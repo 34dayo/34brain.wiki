@@ -26,3 +26,9 @@ truncate -s +50 sample.txt
   - いまのサイズから20バイト減らす
 ```
 truncate -s -20 sample.txt  
+```
+
+### Manenのテストを実行する（bash）
+```
+cd backend && ./mvnw test -Dtest=テストクラス名#メソッド名
+```
