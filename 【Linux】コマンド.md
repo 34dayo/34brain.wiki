@@ -28,7 +28,7 @@ truncate -s +50 sample.txt
 truncate -s -20 sample.txt  
 ```
 
-### Manenのテストを実行する（bash）
+### Mavenのテストを実行する（bash）
 ```
 cd backend && ./mvnw test -Dtest=テストクラス名#メソッド名
 ```
