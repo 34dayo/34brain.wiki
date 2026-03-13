@@ -1,9 +1,13 @@
-EXPLAIN ANALIZE 文頭につけてPLANNING TIME,EXECUTE TIME,合計時間を計測して、エクセルを参考に進める。
+EXPLAIN ANALIZEを文頭につけてPLANNING TIME,EXECUTE TIME,合計時間を計測する。
+## 目的
 
 画面の数＝シートの数
-# タイトル
+
+## SQL実行計画のサンプルフォーマット
+
+### タイトル
 ---
-## 概要
+#### 概要
 ---
 
 **実行環境：**
@@ -21,7 +25,7 @@ EXPLAIN ANALIZE 文頭につけてPLANNING TIME,EXECUTE TIME,合計時間を計�
 |テーブル３||
 
 ---
-## 1. SQL1つ目
+#### 1. SQL1つ目
 **SQL概要：**　SQL文が何をするかの説明
 
 |実行回|Planning Time|Execution Time|処理件数|
@@ -41,12 +45,12 @@ EXPLAIN ANALIZE 文頭につけてPLANNING TIME,EXECUTE TIME,合計時間を計�
 - サブクエリでは～
 - メインクエリでは～
 ---
-## 2.SQL2文目
+#### 2.SQL2文目
 ---
 1と同じ。
 
 ---
-## まとめ
+#### まとめ
 ---
 
 |#|SQL|平均Planning Time（初回除く）|平均Execution Time（初回除く）|処理件数|
