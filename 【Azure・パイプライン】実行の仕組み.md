@@ -13,6 +13,7 @@ pipeline実行の流れ
 7. 結果をDevOpsに報告する
 
 - Self-hosted agentの**ソフトウェアはMicrosoftが提供**するが、**実行環境（VM）は自分たちで管理**する
-- `svc.sh`はagentをsystemdサービスとして管理する（起動・停止・状態確認）。（svc.sh はエージェントの状態をつかさどる。）
+- `svc.sh`はagentをsystemdサービスとして管理する（起動・停止・状態確認）。
+（svc.sh はエージェントの状態をつかさどる。）
 
 https://chatgpt.com/share/698eebbf-2514-8008-a0b3-a44dcb1a6029
